@@ -1,0 +1,10 @@
+visual studio code is basically an environment where programmers write their codes
+Visual Studio (VS/VS Code) is an editor used to write, edit, and debug code efficiently.
+
+GitHub is a cloud-based platform used to store, manage, and share your code projects online.
+
+Together, they allow you to save versions of your work, making it easy to revert to old code if something breaks.
+
+They enable collaboration, allowing multiple developers to work on the same project simultaneously without overwriting each other.
+
+Visual Studio integrates with GitHub, letting you push/pull code directly without leaving the editor.
